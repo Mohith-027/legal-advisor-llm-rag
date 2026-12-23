@@ -1,0 +1,15 @@
+.env
+*.pt
+*.pth
+*.pkl
+*.zip
+*.pdf
+*.json
+!*.ipynb
+data/
+Dataset/
+Training/
+checkpoints/
+vectorstore/
+__pycache__/
+.ipynb_checkpoints/
